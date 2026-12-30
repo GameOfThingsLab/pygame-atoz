@@ -1,2 +1,62 @@
-# pygame-atoz
-An educational collection of Python and Pygame projects based on the Pygame from A to Z course by Packt Publishing, featuring learning notes, game development experiments, improvements and original extensions.
+![Game of Things Lab — Build. Experiment. Learn. Play.](https://raw.githubusercontent.com/GameOfThingsLab/.github/main/assets/banner.png)
+
+# Pygame A to Z
+
+How do you make a spaceship move at the same speed on two different computers? What happens when a snake moves into the square its tail just left?
+
+This collection explores Python and Pygame through four games. It follows my work on Packt Publishing’s [Python for Game Programming – Pygame from A to Z](https://github.com/PacktPublishing/Python-for-Game-Programming---Pygame-from-A-to-Z) and the experiments I want to try beyond the course.
+
+**Start here.** This public repository is the study guide. The four games live in separate private repositories. The exercises below are suggestions you can try in your own projects.
+
+## Game index
+
+| Game | Learning focus | Question to investigate |
+| --- | --- | --- |
+| [Snake](#snake) | Grid movement, lists and collision checks | When should the tail move? |
+| [Spaceship](#spaceship) | Input, elapsed time and movement | Does frame rate affect speed? |
+| [Car Race](#car-race) | Obstacles and difficulty | Can the player always find a way through? |
+| [Sharpshooter](#sharpshooter) | Mouse input, hit detection and scoring | Which clicks count as hits? |
+
+## Experiments
+
+### Snake
+
+Draw a four-segment snake in a U shape on a grid. Move its head into the square occupied by the tip of its tail.
+
+- **Try it twice.** First let the tail move away, then repeat with the tail held in place for one growth step.
+- **Check the result.** The move should be safe when the tail leaves and a collision when it stays. Use both cases to test the order of your updates.
+
+### Spaceship
+
+Set the ship’s speed to 150 pixels per second. Multiply that speed by the elapsed time in seconds on each frame. Keep the position as a floating-point number until you draw the ship.
+
+- **Try it twice.** Move right for two seconds at 30 FPS and again at 60 FPS, leaving enough room to avoid the screen edge.
+- **Check the result.** Both runs should cover about 300 pixels. If they differ, check the time units and where you round the position.
+
+### Car Race
+
+Sketch a three-lane road. Leave only the left lane open in one row of obstacles and only the right lane open in the next.
+
+- **Try it twice.** Give the car 0.4 seconds to change one lane. Space the rows first 1 second apart, then 0.6 seconds apart.
+- **Check the result.** Two lane changes take 0.8 seconds even before reaction time. Use that limit to reject impossible layouts.
+
+### Sharpshooter
+
+Draw a circular target with a radius of 30 pixels. Compare clicks against its bounding square and then against the circle itself.
+
+- **Try it twice.** Click 20 pixels right and 20 down from the centre, then 25 right and 25 down.
+- **Check the result.** Both clicks fall inside the square, but only the first hits the circle. Test with `dx**2 + dy**2 <= radius**2`.
+
+## Keep a learning log
+
+For each change, record the starting behaviour, your prediction, the result and one follow-up question. Label which parts follow the course and which are your own extensions.
+
+**Hardware challenge:** replace the left and right arrow keys in Car Race with two physical buttons. Keep the lane-change rules unchanged and compare how early players start to turn.
+
+## Credits and resources
+
+- [Packt Publishing · Course repository](https://github.com/PacktPublishing/Python-for-Game-Programming---Pygame-from-A-to-Z) — original course reference.
+- [Pygame documentation](https://www.pygame.org/docs/) — API reference for timing, input and drawing.
+- [Game of Things](https://www.engdevsys.pt/pl-eds-game-of-things/) — the wider EngDevSys project.
+
+This is an independent learning collection by [Game of Things Lab](https://github.com/GameOfThingsLab). Course materials and third-party assets are subject to their own terms.
