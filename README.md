@@ -20,6 +20,20 @@ This collection explores Python and Pygame through four games. It follows my wor
 | [Sharpshooter](#sharpshooter) | Mouse input, hit detection and scoring | Which clicks count as hits? |
 | [Sharpshooter](#sharpshooter) | Keyboard input, projectile collisions and scoring | When should an enemy disappear? |
 
+## First educational pre-releases
+
+All four private games reached **v0.1.0**. The collection covers **37 standalone learning stages**. The public exercises can be explored independently.
+
+| Game | Stages | What to investigate |
+| --- | ---: | --- |
+| [Snake](#snake) | 7 | Can an apple appear on the new head position? |
+| [Spaceship](#spaceship) | 7 | Does the collision rectangle move with its sprite? |
+| [Car Race](#car-race) | 8 | Can a hidden car still cause a crash? |
+| [Sharpshooter](#sharpshooter) | 15 | Does the enemy disappear when its health reaches zero? |
+
+All 37 study scripts ran with virtual video and audio devices on Linux using Python 3.12.16 and Pygame 2.6.1. These checks cover the local study copies. Desktop playtesting remains pending.
+
+
 ## Experiments
 
 ### Snake
