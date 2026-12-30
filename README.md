@@ -18,6 +18,7 @@ This collection explores Python and Pygame through four games. It follows my wor
 | [Spaceship](#spaceship) | Input, elapsed time and movement | Does frame rate affect speed? |
 | [Car Race](#car-race) | Obstacles and difficulty | Can the player always find a way through? |
 | [Sharpshooter](#sharpshooter) | Mouse input, hit detection and scoring | Which clicks count as hits? |
+| [Sharpshooter](#sharpshooter) | Keyboard input, projectile collisions and scoring | When should an enemy disappear? |
 
 ## Experiments
 
@@ -43,11 +44,10 @@ Sketch a three-lane road. Leave only the left lane open in one row of obstacles 
 - **Check the result.** Two lane changes take 0.8 seconds even before reaction time. Use that limit to reject impossible layouts.
 
 ### Sharpshooter
+A patrolling enemy starts with nine health points. Each hit awards one point. Predict the score when the enemy disappears.
 
-Draw a circular target with a radius of 30 pixels. Compare clicks against its bounding square and then against the circle itself.
-
-- **Try it twice.** Click 20 pixels right and 20 down from the centre, then 25 right and 25 down.
-- **Check the result.** Both clicks fall inside the square, but only the first hits the circle. Test with `dx**2 + dy**2 <= radius**2`.
+- **Try it twice.** Compare checking for zero health before a hit with checking immediately after subtracting one point.
+- **Check the result.** The first approach can leave the enemy visible at zero health until a tenth hit. The second ends the encounter on the ninth hit.
 
 ## Keep a learning log
 
