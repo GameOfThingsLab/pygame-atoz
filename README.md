@@ -6,7 +6,9 @@ How do you make a spaceship move at the same speed on two different computers? W
 
 This collection explores Python and Pygame through four games. It follows my work on Packt Publishing’s [Python for Game Programming – Pygame from A to Z](https://github.com/PacktPublishing/Python-for-Game-Programming---Pygame-from-A-to-Z) and the experiments I want to try beyond the course.
 
-**Start here.** This public repository is the study guide. The four games live in separate private repositories. The exercises below are suggestions you can try in your own projects.
+**Start with the [learning path](LEARNING.md)** to set up Python and Pygame and try ten short experiments. You can follow the guide without access to the four private game repositories.
+
+[Game index](#game-index) · [Roadmap](ROADMAP.md) · [References](REFERENCES.md) · [Credits](CREDITS.md) · [Licensing notice](LICENSE)
 
 ## Game index
 
@@ -49,7 +51,7 @@ Draw a circular target with a radius of 30 pixels. Compare clicks against its bo
 
 ## Keep a learning log
 
-For each change, record the starting behaviour, your prediction, the result and one follow-up question. Label which parts follow the course and which are your own extensions.
+Use the [learning log template](LEARNING.md#learning-log). For each change, record the starting behaviour, your prediction, the result and one follow-up question. Label which parts follow the course and which are your own extensions.
 
 **Hardware challenge:** replace the left and right arrow keys in Car Race with two physical buttons. Keep the lane-change rules unchanged and compare how early players start to turn.
 
